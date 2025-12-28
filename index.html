@@ -1,277 +1,143 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Comfortable Everyday Intimates</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Discover comfortable, supportive, and stylish everyday underwear for women. Handpicked favorites.">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comfort Wear Picks | Women's Bras, Underwear & Leggings</title>
+  <meta name="description" content="Shop best-selling women's bras, underwear, leggings & tights. Comfortable, stylish, and perfect for everyday wear. Curated for US & Western women." />
   <style>
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
       background: #f8f8fb;
       color: #333;
     }
-
     header {
-      background: linear-gradient(135deg, #ff7eb3, #ff758c);
-      color: white;
+      background: linear-gradient(135deg, #f06292, #ba68c8);
+      color: #fff;
       text-align: center;
-      padding: 30px 15px;
+      padding: 40px 20px;
     }
+    header h1 { margin: 0 0 10px; font-size: 32px; }
+    header p { margin: 0; font-size: 16px; opacity: 0.95; }section { padding: 40px 20px; max-width: 1200px; margin: auto; }
+section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 26px;
+}
 
-    header h1 {
-      margin: 0;
-      font-size: 26px;
-    }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
 
-    header p {
-      margin-top: 8px;
-      font-size: 15px;
-      opacity: 0.95;
-    }
+.card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease;
+}
+.card:hover { transform: translateY(-4px); }
 
-    .container {
-      max-width: 1200px;
-      margin: 30px auto;
-      padding: 0 15px;
-    }
+.card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  background: #fafafa;
+}
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
+.card-content {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
 
-    .card {
-      background: white;
-      border-radius: 14px;
-      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.2s ease;
-    }
+.card-content h3 {
+  font-size: 15px;
+  margin: 0 0 12px;
+  line-height: 1.4;
+}
 
-    .card:hover {
-      transform: translateY(-4px);
-    }
+.btn {
+  margin-top: auto;
+  text-align: center;
+  padding: 12px;
+  background: #ff4081;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+.btn:hover { background: #e73370; }
 
-    .card img {
-      width: 100%;
-      height: 220px;
-      object-fit: cover;
-    }
+.trust {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+  padding: 30px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  text-align: center;
+}
 
-    .card-content {
-      padding: 15px;
-      flex-grow: 1;
-    }
+.trust div {
+  font-size: 14px;
+}
 
-    .card-content h3 {
-      font-size: 16px;
-      margin: 0 0 8px;
-    }
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 13px;
+  color: #777;
+}
+footer a { color: #777; text-decoration: none; }
 
-    .card-content p {
-      font-size: 14px;
-      margin: 0 0 12px;
-      color: #555;
-    }
-
-    .btn {
-      display: block;
-      text-align: center;
-      margin: 0 15px 15px;
-      padding: 10px;
-      background: #ff5c8a;
-      color: white;
-      text-decoration: none;
-      border-radius: 25px;
-      font-size: 14px;
-      font-weight: bold;
-    }
-
-    .btn:hover {
-      background: #e94b78;
-    }
-
-    footer {
-      text-align: center;
-      font-size: 12px;
-      color: #777;
-      padding: 25px 10px;
-    }
   </style>
 </head>
-
-<body>
-
-<header>
-  <h1>Everyday Comfort Essentials</h1>
-  <p>Soft • Supportive • Everyday Wear</p>
-</header>
-
-<div class="container">
+<body><header>
+  <h1>Comfort Wear Picks</h1>
+  <p>Everyday Comfort • Premium Quality • Loved by Women</p>
+</header><section>
+  <h2>Best-Selling Bras</h2>
   <div class="grid">
-
-    <!-- ITEM 1 -->
-    <div class="card">
-      <img src="IMAGE_URL_1" alt="Comfort Bra">
-      <div class="card-content">
-        <h3>Soft Comfort Bra</h3>
-        <p>Breathable fabric with gentle support for all-day comfort.</p>
-      </div>
-      <a class="btn" href="AFFILIATE_LINK_1" target="_blank">Check Price</a>
-    </div>
-
-    <!-- ITEM 2 -->
-    <div class="card">
-      <img src="IMAGE_URL_2" alt="Seamless Bra">
-      <div class="card-content">
-        <h3>Seamless Everyday Bra</h3>
-        <p>No wires, no marks. Perfect for daily use.</p>
-      </div>
-      <a class="btn" href="AFFILIATE_LINK_2" target="_blank">Check Price</a>
-    </div>
-
-    <!-- ITEM 3 -->
-    <div class="card">
-      <img src="IMAGE_URL_3" alt="Cotton Panty">
-      <div class="card-content">
-        <h3>Breathable Cotton Panty</h3>
-        <p>Lightweight cotton designed for everyday freshness.</p>
-      </div>
-      <a class="btn" href="AFFILIATE_LINK_3" target="_blank">Check Price</a>
-    </div>
-
-    <!-- ITEM 4 -->
-    <div class="card">
-      <img src="IMAGE_URL_4" alt="High Waist Panty">
-      <div class="card-content">
-        <h3>High Waist Comfort Brief</h3>
-        <p>Extra coverage with a smooth, soft feel.</p>
-      </div>
-      <a class="btn" href="AFFILIATE_LINK_4" target="_blank">Check Price</a>
-    </div>
-
-    <!-- ITEM 5 -->
-    <div class="card">
-      <img src="IMAGE_URL_5" alt="Sports Bra">
-      <div class="card-content">
-        <h3>Light Support Sports Bra</h3>
-        <p>Flexible fit for movement and comfort.</p>
-      </div>
-      <a class="btn" href="AFFILIATE_LINK_5" target="_blank">Check Price</a>
-    </div>
-
-    <!-- ITEM 6 -->
-    <div class="card">
-      <img src="IMAGE_URL_6" alt="Wireless Bra">
-      <div class="card-content">
-        <h3>Wireless Lounge Bra</h3>
-        <p>Relaxed fit for home and casual wear.</p>
-      </div>
-      <a class="btn" href="AFFILIATE_LINK_6" target="_blank">Check Price</a>
-    </div>
-
-    <!-- ITEM 7 -->
-    <div class="card">
-      <img src="IMAGE_URL_7" alt="Everyday Brief">
-      <div class="card-content">
-        <h3>Everyday Soft Brief</h3>
-        <p>Simple design with lasting comfort.</p>
-      </div>
-      <a class="btn" href="AFFILIATE_LINK_7" target="_blank">Check Price</a>
-    </div>
-
-    <!-- ITEM 8 -->
-    <div class="card">
-      <img src="IMAGE_URL_8" alt="Seamless Panty">
-      <div class="card-content">
-        <h3>Seamless Invisible Panty</h3>
-        <p>Stays hidden under any outfit.</p>
-      </div>
-      <a class="btn" href="AFFILIATE_LINK_8" target="_blank">Check Price</a>
-    </div>
-
-    <!-- ITEM 9 -->
-    <div class="card">
-      <img src="IMAGE_URL_9" alt="Comfort Bra">
-      <div class="card-content">
-        <h3>Everyday Support Bra</h3>
-        <p>Designed for long wear without discomfort.</p>
-      </div>
-      <a class="btn" href="AFFILIATE_LINK_9" target="_blank">Check Price</a>
-    </div>
-
-    <!-- ITEM 10 -->
-    <div class="card">
-      <img src="IMAGE_URL_10" alt="Cotton Brief">
-      <div class="card-content">
-        <h3>Classic Cotton Brief</h3>
-        <p>Soft cotton that feels great all day.</p>
-      </div>
-      <a class="btn" href="AFFILIATE_LINK_10" target="_blank">Check Price</a>
-    </div>
-
-    <!-- ITEM 11 -->
-    <div class="card">
-      <img src="IMAGE_URL_11" alt="Daily Bra">
-      <div class="card-content">
-        <h3>Daily Wear Comfort Bra</h3>
-        <p>Simple, smooth, and reliable fit.</p>
-      </div>
-      <a class="btn" href="AFFILIATE_LINK_11" target="_blank">Check Price</a>
-    </div>
-
-    <!-- ITEM 12 -->
-    <div class="card">
-      <img src="IMAGE_URL_12" alt="Soft Panty">
-      <div class="card-content">
-        <h3>Ultra Soft Panty</h3>
-        <p>Gentle fabric with a cozy feel.</p>
-      </div>
-      <a class="btn" href="AFFILIATE_LINK_12" target="_blank">Check Price</a>
-    </div>
-
-    <!-- ITEM 13 -->
-    <div class="card">
-      <img src="IMAGE_URL_13" alt="Wireless Bra">
-      <div class="card-content">
-        <h3>Relax Fit Wireless Bra</h3>
-        <p>Perfect for everyday comfort.</p>
-      </div>
-      <a class="btn" href="AFFILIATE_LINK_13" target="_blank">Check Price</a>
-    </div>
-
-    <!-- ITEM 14 -->
-    <div class="card">
-      <img src="IMAGE_URL_14" alt="Everyday Brief">
-      <div class="card-content">
-        <h3>All-Day Comfort Brief</h3>
-        <p>Designed for daily movement.</p>
-      </div>
-      <a class="btn" href="AFFILIATE_LINK_14" target="_blank">Check Price</a>
-    </div>
-
-    <!-- ITEM 15 -->
-    <div class="card">
-      <img src="IMAGE_URL_15" alt="Comfort Set">
-      <div class="card-content">
-        <h3>Everyday Comfort Essential</h3>
-        <p>A reliable choice for daily wear.</p>
-      </div>
-      <a class="btn" href="AFFILIATE_LINK_15" target="_blank">Check Price</a>
-    </div>
-
+    <div class="card"><img src="https://m.media-amazon.com/images/I/71AhyjVNXLL._AC_SY741_.jpg"><div class="card-content"><h3>Warner's Women's Easy Does It No Dig Wire-Free Bra</h3><a class="btn" href="https://amzn.to/44PRN90" target="_blank">Buy on Amazon</a></div></div>
+    <div class="card"><img src="https://m.media-amazon.com/images/I/818FevnKv1L._AC_SX679_.jpg"><div class="card-content"><h3>Racerback Sports Bra with Pads – High Impact Yoga & Workout</h3><a class="btn" href="https://amzn.to/4sgJQDN" target="_blank">Buy on Amazon</a></div></div>
+    <div class="card"><img src="https://m.media-amazon.com/images/I/81ljqbd-sYL._AC_SX679_.jpg"><div class="card-content"><h3>AKAMC Cross Back Sports Bra – Adjustable & Padded</h3><a class="btn" href="https://amzn.to/44ORivL" target="_blank">Buy on Amazon</a></div></div>
+    <div class="card"><img src="https://m.media-amazon.com/images/I/61FFAESOeEL._AC_SX679_.jpg"><div class="card-content"><h3>Plus Size Wireless Full Coverage Comfort Bra</h3><a class="btn" href="https://amzn.to/49eqUwO" target="_blank">Buy on Amazon</a></div></div>
+    <div class="card"><img src="https://m.media-amazon.com/images/I/71LvX1MNglL._AC_SY679_.jpg"><div class="card-content"><h3>Pose Free Seamless Wireless Push-Up T-Shirt Bra</h3><a class="btn" href="https://amzn.to/49vBAs0" target="_blank">Buy on Amazon</a></div></div>
+    <div class="card"><img src="https://m.media-amazon.com/images/I/81rUvSYKWbL._AC_SX679_.jpg"><div class="card-content"><h3>Glamorise Full Figure Wonderwire Front-Closure Bra</h3><a class="btn" href="https://amzn.to/3LmF4nB" target="_blank">Buy on Amazon</a></div></div>
   </div>
-</div>
-
-<footer>
-  <p>As an Amazon Associate I earn from qualifying purchases.</p>
-</footer>
-
-</body>
+</section><section>
+  <h2>Comfortable Underwear</h2>
+  <div class="grid">
+    <div class="card"><img src="https://m.media-amazon.com/images/I/71QQMTuA15L._AC_SX679_.jpg"><div class="card-content"><h3>Amazon Essentials Cotton Bikini Briefs (Multi-Pack)</h3><a class="btn" href="https://amzn.to/45uGGCu" target="_blank">Buy on Amazon</a></div></div>
+    <div class="card"><img src="https://m.media-amazon.com/images/I/61cX8oAx8AL._AC_SX679_.jpg"><div class="card-content"><h3>wirarpa High Waisted Cotton Full Coverage Panties</h3><a class="btn" href="https://amzn.to/49erfQ6" target="_blank">Buy on Amazon</a></div></div>
+    <div class="card"><img src="https://m.media-amazon.com/images/I/71BwFv08ajL._AC_SY679_.jpg"><div class="card-content"><h3>FINETOO Seamless Hipster No-Show Panties (6 Pack)</h3><a class="btn" href="https://amzn.to/44IGyiz" target="_blank">Buy on Amazon</a></div></div>
+    <div class="card"><img src="https://m.media-amazon.com/images/I/615TrVmdleL._AC_SX679_.jpg"><div class="card-content"><h3>Molasus High Waisted Full Coverage Cotton Underwear</h3><a class="btn" href="https://amzn.to/4slljh2" target="_blank">Buy on Amazon</a></div></div>
+  </div>
+</section><section>
+  <h2>Leggings & Tights</h2>
+  <div class="grid">
+    <div class="card"><img src="https://m.media-amazon.com/images/I/81DRlyL4dnL._AC_SX522_.jpg"><div class="card-content"><h3>NexiEpoch High Waisted Capri Leggings with Pockets</h3><a class="btn" href="https://amzn.to/49r5T3b" target="_blank">Buy on Amazon</a></div></div>
+    <div class="card"><img src="https://m.media-amazon.com/images/I/613qqrZwqyL._AC_SY679_.jpg"><div class="card-content"><h3>90 Degree By Reflex Power Flex Yoga Pants</h3><a class="btn" href="https://amzn.to/4jiCHP9" target="_blank">Buy on Amazon</a></div></div>
+    <div class="card"><img src="https://m.media-amazon.com/images/I/6162I179jvL._AC_SY679_.jpg"><div class="card-content"><h3>IUGA Fleece Lined Thermal Winter Leggings</h3><a class="btn" href="https://amzn.to/4awi7sp" target="_blank">Buy on Amazon</a></div></div>
+    <div class="card"><img src="https://m.media-amazon.com/images/I/81sP7Y0RjeL._AC_SY679_.jpg"><div class="card-content"><h3>No Nonsense Super Opaque Control Top Tights</h3><a class="btn" href="https://amzn.to/4pa7bEj" target="_blank">Buy on Amazon</a></div></div>
+  </div>
+</section><section>
+  <div class="trust">
+    <div>✔ Trusted Amazon Brands</div>
+    <div>✔ Designed for US & Western Women</div>
+    <div>✔ Comfort, Fit & Style Focused</div>
+    <div>✔ Perfect for Daily Wear & Workout</div>
+  </div>
+</section><footer>
+  <p>As an Amazon Associate, we earn from qualifying purchases.</p>
+  <p>© 2025 Comfort Wear Picks</p>
+</footer></body>
 </html>
